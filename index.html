@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paphakorn Chandee - Resume</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config & Custom Styles -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e2e',
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Base styles and utility classes for animations */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .stagger-1 { animation-delay: 100ms; }
+        .stagger-2 { animation-delay: 200ms; }
+        .stagger-3 { animation-delay: 300ms; }
+        .stagger-4 { animation-delay: 400ms; }
+        
+        /* Ensure elements are hidden before animation */
+        .opacity-0-init { opacity: 0; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Hero / Header Section -->
+    <header class="bg-gradient-to-br from-slate-900 via-slate-850 to-blue-900 text-white py-20 px-6 sm:px-12 relative overflow-hidden">
+        <!-- Decorative background element -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-blue-500 opacity-10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-cyan-500 opacity-10 blur-3xl"></div>
+        
+        <div class="max-w-5xl mx-auto relative z-10 opacity-0-init animate-fade-in-up">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-4">
+                Paphakorn Chandee 
+                <span class="block text-2xl sm:text-3xl font-medium text-slate-300 mt-2 font-thai">(ปภากร จันทร์ดี)</span>
+            </h1>
+            <h2 class="text-xl sm:text-2xl text-blue-300 font-medium mb-6">
+                Computer Engineering & Science Student
+            </h2>
+            <div class="flex flex-wrap items-center gap-4 text-slate-300 text-sm sm:text-base">
+                <div class="flex items-center gap-2 bg-slate-800/50 px-4 py-2 rounded-full border border-slate-700/50 backdrop-blur-sm">
+                    <i class="fa-solid fa-location-dot text-blue-400"></i>
+                    <span>Laem Chabang, Chon Buri, Thailand</span>
+                </div>
+                <div class="flex items-center gap-2 bg-slate-800/50 px-4 py-2 rounded-full border border-slate-700/50 backdrop-blur-sm">
+                    <i class="fa-solid fa-id-card text-blue-400"></i>
+                    <span>Student ID: 6730300809</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-6 py-12 sm:py-16 space-y-16">
+
+        <!-- Two Column Layout for About & Education -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 opacity-0-init animate-fade-in-up stagger-1">
+            
+            <!-- About Me -->
+            <section class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
+                        <i class="fa-solid fa-user text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900">About Me</h3>
+                </div>
+                <p class="text-slate-600 leading-relaxed">
+                    I am an enthusiastic Computer Engineering/Science student passionate about software development, automation, and continuous integration. I thrive on solving complex problems, building efficient pipelines, and exploring the mechanics of modern software architecture. Always eager to learn new technologies and apply them to real-world projects.
+                </p>
+            </section>
+
+            <!-- Education -->
+            <section class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
+                        <i class="fa-solid fa-graduation-cap text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900">Education</h3>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow duration-300">
+                    <h4 class="text-lg font-bold text-slate-800">University/Institution Name</h4>
+                    <p class="text-blue-600 font-medium mb-2">Bachelor of Science in Computer Engineering</p>
+                    <div class="flex items-center gap-2 text-sm text-slate-500 mb-4">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>Expected Graduation: 2028</span>
+                    </div>
+                    <p class="text-slate-600 text-sm">
+                        Focusing on software engineering principles, system architecture, and modern deployment pipelines.
+                    </p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Skills Section -->
+        <section class="space-y-6 opacity-0-init animate-fade-in-up stagger-2">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
+                    <i class="fa-solid fa-code text-xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900">Technical Skills</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Programming -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <h4 class="text-slate-800 font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-terminal text-slate-400"></i> Programming
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">Python</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">HTML5</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">CSS3</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Tech -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <h4 class="text-slate-800 font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-wrench text-slate-400"></i> Tools & Tech
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">Makefiles</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">LaTeX</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">Git</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">GitHub Pages</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">GitHub Actions</span>
+                    </div>
+                </div>
+
+                <!-- Concepts -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <h4 class="text-slate-800 font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-lightbulb text-slate-400"></i> Concepts
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Semantic Versioning</span>
+                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">CI/CD Pipelines</span>
+                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Unit Testing</span>
+                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Integration Testing</span>
+                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Regression Testing</span>
+                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Mocking</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="space-y-6 opacity-0-init animate-fade-in-up stagger-3">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
+                    <i class="fa-solid fa-folder-open text-xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-900">Featured Projects</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Project 1 -->
+                <div class="group bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+                    <div class="h-2 bg-gradient-to-r from-blue-500 to-cyan-400"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">Data Visualization Automation</h4>
+                            <div class="p-2 bg-slate-50 rounded-full text-slate-400">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 mb-6 line-clamp-3">
+                            Developed an automated build system for generating and plotting data. Utilized Python for data processing and matplotlib for visualization, integrated entirely through Makefiles to automatically compile the final output into a LaTeX document.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">Python</span>
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">Makefile</span>
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">LaTeX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+                    <div class="h-2 bg-gradient-to-r from-teal-400 to-blue-500"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">Static Site Deployment</h4>
+                            <div class="p-2 bg-slate-50 rounded-full text-slate-400">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 mb-6 line-clamp-3">
+                            Engineered a continuous integration and continuous deployment (CI/CD) pipeline using GitHub Actions. Successfully hosted a personal web page via GitHub Pages, demonstrating modern deployment practices and automated testing workflows.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">GitHub Actions</span>
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">CI/CD</span>
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Contact / Footer Section -->
+    <footer class="bg-slate-900 text-white mt-12 py-12 border-t border-slate-800 opacity-0-init animate-fade-in-up stagger-4">
+        <div class="max-w-5xl mx-auto px-6 text-center space-y-8">
+            <div class="space-y-4">
+                <h3 class="text-2xl font-bold">Let's Connect</h3>
+                <p class="text-slate-400 max-w-md mx-auto">
+                    I'm always open to discussing tech, new projects, or potential opportunities. Feel free to reach out!
+                </p>
+            </div>
+            
+            <div class="flex justify-center gap-6">
+                <a href="mailto:placeholder@email.com" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-blue-600 hover:text-white hover:-translate-y-1 transition-all duration-300 group" aria-label="Email">
+                    <i class="fa-solid fa-envelope text-xl group-hover:scale-110 transition-transform"></i>
+                </a>
+                <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-slate-700 hover:text-white hover:-translate-y-1 transition-all duration-300 group" aria-label="GitHub">
+                    <i class="fa-brands fa-github text-xl group-hover:scale-110 transition-transform"></i>
+                </a>
+                <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-blue-500 hover:text-white hover:-translate-y-1 transition-all duration-300 group" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in text-xl group-hover:scale-110 transition-transform"></i>
+                </a>
+            </div>
+            
+            <div class="pt-8 border-t border-slate-800 text-slate-500 text-sm flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 Paphakorn Chandee. All rights reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart text-red-500/70 mx-1"></i> using HTML & Tailwind CSS</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
