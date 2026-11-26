@@ -1,270 +1,183 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paphakorn Chandee - Resume</title>
-    
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Tailwind Config & Custom Styles -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        slate: {
-                            850: '#151e2e',
-                        }
-                    },
-                    animation: {
-                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
-                    },
-                    keyframes: {
-                        fadeInUp: {
-                            '0%': { opacity: '0', transform: 'translateY(20px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Base styles and utility classes for animations */
-        body {
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-        .stagger-1 { animation-delay: 100ms; }
-        .stagger-2 { animation-delay: 200ms; }
-        .stagger-3 { animation-delay: 300ms; }
-        .stagger-4 { animation-delay: 400ms; }
-        
-        /* Ensure elements are hidden before animation */
-        .opacity-0-init { opacity: 0; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paphakorn Chandee – Resume</title>
+<meta name="description" content="Resume of Paphakorn Chandee, Computer Engineering and Informatics student at Kasetsart University, Sriracha Campus.">
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  * { box-sizing: border-box; }
+  html { background: #f2f2f2; }
+  body {
+    margin: 0;
+    font-family: "Calibri", "Carlito", "Segoe UI", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.32;
+    color: #111;
+  }
+  .page {
+    max-width: 210mm;
+    margin: 24px auto;
+    padding: 14mm 15mm;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,.15);
+  }
+  header { text-align: center; margin-bottom: 8px; }
+  h1 { font-size: 20pt; margin: 0; letter-spacing: .5px; }
+  .contact { margin-top: 3px; font-size: 10pt; }
+  .contact span + span::before { content: " | "; color: #555; }
+  a { color: #111; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    margin: 11px 0 4px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #111;
+  }
+  p { margin: 0 0 3px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; }
+  .row .right { white-space: nowrap; text-align: right; }
+  .entry { margin-bottom: 6px; }
+  .title { font-weight: bold; }
+  .sub { font-style: italic; }
+  ul { margin: 2px 0 0; padding-left: 16px; }
+  li { margin-bottom: 1px; }
+  .skills p { margin-bottom: 2px; }
+  .label { font-weight: bold; }
+  @media print {
+    html { background: #fff; }
+    .page { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    body { font-size: 10pt; line-height: 1.24; }
+    h2 { margin: 8px 0 3px; }
+    .entry { margin-bottom: 4px; }
+  }
+  @media (max-width: 640px) {
+    .page { margin: 0; padding: 18px 16px; box-shadow: none; }
+    .row { flex-direction: column; gap: 0; }
+    .row .right { text-align: left; }
+  }
+</style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans">
+<body>
+<main class="page">
 
-    <!-- Hero / Header Section -->
-    <header class="bg-gradient-to-br from-slate-900 via-slate-850 to-blue-900 text-white py-20 px-6 sm:px-12 relative overflow-hidden">
-        <!-- Decorative background element -->
-        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-blue-500 opacity-10 blur-3xl"></div>
-        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-cyan-500 opacity-10 blur-3xl"></div>
-        
-        <div class="max-w-5xl mx-auto relative z-10 opacity-0-init animate-fade-in-up">
-            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-4">
-                Paphakorn Chandee 
-                <span class="block text-2xl sm:text-3xl font-medium text-slate-300 mt-2 font-thai">(ปภากร จันทร์ดี)</span>
-            </h1>
-            <h2 class="text-xl sm:text-2xl text-blue-300 font-medium mb-6">
-                Computer Engineering Student
-            </h2>
-            <div class="flex flex-wrap items-center gap-4 text-slate-300 text-sm sm:text-base">
-                <div class="flex items-center gap-2 bg-slate-800/50 px-4 py-2 rounded-full border border-slate-700/50 backdrop-blur-sm">
-                    <i class="fa-solid fa-location-dot text-blue-400"></i>
-                    <span>Laem Chabang, Chon Buri, Thailand</span>
-                </div>
-                <div class="flex items-center gap-2 bg-slate-800/50 px-4 py-2 rounded-full border border-slate-700/50 backdrop-blur-sm">
-                    <i class="fa-solid fa-id-card text-blue-400"></i>
-                    <span>Student ID: 6730300809</span>
-                </div>
-            </div>
-        </div>
-    </header>
+<header>
+  <h1>PAPHAKORN CHANDEE</h1>
+  <div class="contact">
+    <span>Si Racha, Chon Buri, Thailand</span>
+    <span><a href="mailto:papakon805@gmail.com">papakon805@gmail.com</a></span>
+    <span><a href="https://www.linkedin.com/in/paphakorn-chandee-54790a339/">LinkedIn: Paphakorn Chandee</a></span>
+    <span><a href="https://github.com/BoBoXbank">github.com/BoBoXbank</a></span>
+  </div>
+</header>
 
-    <!-- Main Content Container -->
-    <main class="max-w-5xl mx-auto px-6 py-12 sm:py-16 space-y-16">
+<section>
+  <h2>Summary</h2>
+  <p>Third-year Computer Engineering student (GPAX 3.73) seeking a co-op position from November 2027 to March 2028 in embedded systems, industrial IoT or digital hardware. Builds firmware for ESP32 microcontrollers, RTL designs for FPGAs and Linux system software, and publishes each project on GitHub with its test results.</p>
+</section>
 
-        <!-- Two Column Layout for About & Education -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 opacity-0-init animate-fade-in-up stagger-1">
-            
-            <!-- About Me -->
-            <section class="space-y-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
-                        <i class="fa-solid fa-user text-xl"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900">About Me</h3>
-                </div>
-                <p class="text-slate-600 leading-relaxed">
-                    I am an enthusiastic Computer Engineering/Science student passionate about software development, automation, and continuous integration. I thrive on solving complex problems, building efficient pipelines, and exploring the mechanics of modern software architecture. Always eager to learn new technologies and apply them to real-world projects.
-                </p>
-            </section>
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="title">Kasetsart University, Sriracha Campus</span>
+      <span class="right">Jun 2024 – Mar 2028 (expected)</span>
+    </div>
+    <div class="row">
+      <span class="sub">Bachelor of Engineering in Computer Engineering and Informatics, Co-operative Education Track</span>
+      <span class="right">GPAX 3.73 / 4.00</span>
+    </div>
+    <p><span class="label">Relevant coursework (grade A):</span> Introduction to Embedded Systems and Lab, Digital Circuit Design with VHDL, Operating Systems, Data Communications and Computer Networks, Wireless and Mobile Networks, Database Systems and Lab.</p>
+    <p><span class="label">Current semester:</span> Real-Time Operating System, Cloud Computing, Machine Learning, Software Engineering, Digital Twin in Industry 4.0 (graduate course).</p>
+  </div>
+</section>
 
-            <!-- Education -->
-            <section class="space-y-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
-                        <i class="fa-solid fa-graduation-cap text-xl"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900">Education</h3>
-                </div>
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow duration-300">
-                    <h4 class="text-lg font-bold text-slate-800">University/Institution Name</h4>
-                    <p class="text-blue-600 font-medium mb-2">Bachelor of Science in Computer Engineering</p>
-                    <div class="flex items-center gap-2 text-sm text-slate-500 mb-4">
-                        <i class="fa-regular fa-calendar"></i>
-                        <span>Expected Graduation: 2028</span>
-                    </div>
-                    <p class="text-slate-600 text-sm">
-                        Focusing on software engineering principles, system architecture, and modern deployment pipelines.
-                    </p>
-                </div>
-            </section>
-        </div>
+<section class="skills">
+  <h2>Technical Skills</h2>
+  <p><span class="label">Languages:</span> C, C++, Python, Verilog, Java, SQL, HTML</p>
+  <p><span class="label">Embedded and hardware:</span> ESP32 (Arduino framework, PlatformIO), FreeRTOS, UART, SPI, I2C, ADC/DAC/PWM, Altera DE1 FPGA, Quartus II, ModelSim, RISC-V GCC toolchain</p>
+  <p><span class="label">Networking and systems:</span> TCP/IP, MQTT over TLS, Wi-Fi, Bluetooth, Linux, shell scripting, Git</p>
+  <p><span class="label">Web and data:</span> Flask, MySQL, REST APIs, JSON</p>
+</section>
 
-        <!-- Skills Section -->
-        <section class="space-y-6 opacity-0-init animate-fade-in-up stagger-2">
-            <div class="flex items-center gap-3 mb-6">
-                <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
-                    <i class="fa-solid fa-code text-xl"></i>
-                </div>
-                <h3 class="text-2xl font-bold text-slate-900">Technical Skills</h3>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Programming -->
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
-                    <h4 class="text-slate-800 font-bold mb-4 flex items-center gap-2">
-                        <i class="fa-solid fa-terminal text-slate-400"></i> Programming
-                    </h4>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">Python</span>
-                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">HTML5</span>
-                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">CSS3</span>
-                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-lg text-sm font-medium">JavaScript</span>
-                    </div>
-                </div>
+<section>
+  <h2>Projects</h2>
 
-                <!-- Tools & Tech -->
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
-                    <h4 class="text-slate-800 font-bold mb-4 flex items-center gap-2">
-                        <i class="fa-solid fa-wrench text-slate-400"></i> Tools & Tech
-                    </h4>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">Makefiles</span>
-                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">LaTeX</span>
-                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">Git</span>
-                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">GitHub Pages</span>
-                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg text-sm font-medium border border-blue-100">GitHub Actions</span>
-                    </div>
-                </div>
+  <div class="entry">
+    <div class="row">
+      <span><span class="title">RV32I Single-Cycle SoC on FPGA</span> · Individual · <a href="https://github.com/BoBoXbank/rv32i-soc-fpga">GitHub</a></span>
+      <span class="right">Aug – Oct 2026</span>
+    </div>
+    <ul>
+      <li>Designed a single-cycle RISC-V (RV32I subset) processor with memory-mapped GPIO in Verilog and ran C firmware on an Altera DE1 board; the whole-SoC testbench passes 16 of 16 checks.</li>
+      <li>Closed timing at 25 MHz with +6.2 ns setup slack using 32% of the FPGA logic; an earlier version reached 36.96 MHz in a PLL clock sweep.</li>
+    </ul>
+  </div>
 
-                <!-- Concepts -->
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
-                    <h4 class="text-slate-800 font-bold mb-4 flex items-center gap-2">
-                        <i class="fa-solid fa-lightbulb text-slate-400"></i> Concepts
-                    </h4>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Semantic Versioning</span>
-                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">CI/CD Pipelines</span>
-                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Unit Testing</span>
-                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Integration Testing</span>
-                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Regression Testing</span>
-                        <span class="px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg text-sm font-medium border border-teal-100">Mocking</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <div class="entry">
+    <div class="row">
+      <span><span class="title">Wireless Polygraph Wristband</span> · Pair project · <a href="https://github.com/Baconkinh/Wireless-Polygraph-2026">GitHub</a></span>
+      <span class="right">Jun – Oct 2026</span>
+    </div>
+    <ul>
+      <li>Built an ESP32-C3 wearable that reads heart rate, hand tremor, skin temperature and skin conductance and classifies each answer on the device with a logistic-regression model.</li>
+      <li>Organized the firmware as 6 FreeRTOS tasks with a 3-level watchdog and OTA updates, streaming live data over Wi-Fi to a Python FastAPI desktop app.</li>
+    </ul>
+  </div>
 
-        <!-- Projects Section -->
-        <section class="space-y-6 opacity-0-init animate-fade-in-up stagger-3">
-            <div class="flex items-center gap-3 mb-6">
-                <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600">
-                    <i class="fa-solid fa-folder-open text-xl"></i>
-                </div>
-                <h3 class="text-2xl font-bold text-slate-900">Featured Projects</h3>
-            </div>
+  <div class="entry">
+    <div class="row">
+      <span><span class="title">ESP32 Embedded Firmware Labs</span> · Pair work · <a href="https://github.com/BoBoXbank/esp32-embedded-labs">GitHub</a></span>
+      <span class="right">Jun – Oct 2026</span>
+    </div>
+    <ul>
+      <li>Wrote firmware for 20 projects covering interrupts, UART, SPI and I2C peripherals, ADC/DAC, NVS settings, SPIFFS logging and an on-board JSON web API.</li>
+      <li>Connected the board to HiveMQ Cloud over MQTT/TLS with last-will status; all 20 projects build in PlatformIO with credentials kept out of the source code.</li>
+    </ul>
+  </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Project 1 -->
-                <div class="group bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                    <div class="h-2 bg-gradient-to-r from-blue-500 to-cyan-400"></div>
-                    <div class="p-8">
-                        <div class="flex justify-between items-start mb-4">
-                            <h4 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">Data Visualization Automation</h4>
-                            <div class="p-2 bg-slate-50 rounded-full text-slate-400">
-                                <i class="fa-solid fa-chart-line"></i>
-                            </div>
-                        </div>
-                        <p class="text-slate-600 mb-6 line-clamp-3">
-                            Developed an automated build system for generating and plotting data. Utilized Python for data processing and matplotlib for visualization, integrated entirely through Makefiles to automatically compile the final output into a LaTeX document.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mt-auto">
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">Python</span>
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">Makefile</span>
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">LaTeX</span>
-                        </div>
-                    </div>
-                </div>
+  <div class="entry">
+    <div class="row">
+      <span><span class="title">AES-128 Encryption Core</span> · Individual · <a href="https://github.com/BoBoXbank/aes128-verilog">GitHub</a></span>
+      <span class="right">Sep 2026</span>
+    </div>
+    <ul>
+      <li>Implemented an iterative AES-128 core in Verilog with AI coding assistants under a written timing contract, at 11 clock cycles per block.</li>
+      <li>Verified it with 846 self-checking test cases, two independent instructor testbenches (11/11 and 15/15) and mutation testing with 10 injected bugs.</li>
+    </ul>
+  </div>
 
-                <!-- Project 2 -->
-                <div class="group bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                    <div class="h-2 bg-gradient-to-r from-teal-400 to-blue-500"></div>
-                    <div class="p-8">
-                        <div class="flex justify-between items-start mb-4">
-                            <h4 class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">Static Site Deployment</h4>
-                            <div class="p-2 bg-slate-50 rounded-full text-slate-400">
-                                <i class="fa-solid fa-globe"></i>
-                            </div>
-                        </div>
-                        <p class="text-slate-600 mb-6 line-clamp-3">
-                            Engineered a continuous integration and continuous deployment (CI/CD) pipeline using GitHub Actions. Successfully hosted a personal web page via GitHub Pages, demonstrating modern deployment practices and automated testing workflows.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mt-auto">
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">GitHub Actions</span>
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">CI/CD</span>
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">HTML/CSS</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <div class="entry">
+    <div class="row">
+      <span><span class="title">msh – Mini Unix Shell in C</span> · Team project, sole developer · <a href="https://github.com/BoBoXbank/msh-mini-shell">GitHub</a></span>
+      <span class="right">Sep – Oct 2026</span>
+    </div>
+    <ul>
+      <li>Wrote all of the code for a Linux shell with pipelines, I/O redirection, background jobs and Ctrl-C/Ctrl-Z handling through process groups; passes all 29 cases of a pseudo-terminal test suite, and Valgrind reports no heap leaks in the shell process.</li>
+    </ul>
+  </div>
+</section>
 
-    </main>
+<section>
+  <h2>Certifications and Awards</h2>
+  <ul>
+    <li><span class="label">Information Technology Specialist – Software Development</span>, Certiport (Pearson VUE), Aug 2026 – score 1000/1000</li>
+    <li><span class="label">TOEIC Listening and Reading: 640</span> (CEFR B1), Jul 2026</li>
+    <li><span class="label">Good Academic Performance Award</span>, Kasetsart University – Academic Years 2024 and 2025</li>
+    <li><span class="label">Academic Merit Scholarship</span>, SSUP – Academic Years 2024 and 2025</li>
+    <li><span class="label">ICPC Thailand Eastern Regional Contest 2026</span> – participant, team of three</li>
+  </ul>
+</section>
 
-    <!-- Contact / Footer Section -->
-    <footer class="bg-slate-900 text-white mt-12 py-12 border-t border-slate-800 opacity-0-init animate-fade-in-up stagger-4">
-        <div class="max-w-5xl mx-auto px-6 text-center space-y-8">
-            <div class="space-y-4">
-                <h3 class="text-2xl font-bold">Let's Connect</h3>
-                <p class="text-slate-400 max-w-md mx-auto">
-                    I'm always open to discussing tech, new projects, or potential opportunities. Feel free to reach out!
-                </p>
-            </div>
-            
-            <div class="flex justify-center gap-6">
-                <a href="mailto:placeholder@email.com" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-blue-600 hover:text-white hover:-translate-y-1 transition-all duration-300 group" aria-label="Email">
-                    <i class="fa-solid fa-envelope text-xl group-hover:scale-110 transition-transform"></i>
-                </a>
-                <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-slate-700 hover:text-white hover:-translate-y-1 transition-all duration-300 group" aria-label="GitHub">
-                    <i class="fa-brands fa-github text-xl group-hover:scale-110 transition-transform"></i>
-                </a>
-                <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-blue-500 hover:text-white hover:-translate-y-1 transition-all duration-300 group" aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin-in text-xl group-hover:scale-110 transition-transform"></i>
-                </a>
-            </div>
-            
-            <div class="pt-8 border-t border-slate-800 text-slate-500 text-sm flex flex-col sm:flex-row justify-between items-center gap-4">
-                <p>&copy; 2026 Paphakorn Chandee. All rights reserved.</p>
-                <p>Designed with <i class="fa-solid fa-heart text-red-500/70 mx-1"></i> using HTML & Tailwind CSS</p>
-            </div>
-        </div>
-    </footer>
+<section>
+  <h2>Languages and Availability</h2>
+  <p><span class="label">Languages:</span> Thai (native), English (TOEIC 640, CEFR B1)</p>
+  <p><span class="label">Availability:</span> full-time co-op, November 2027 – March 2028 (one semester); based in Si Racha, Chon Buri</p>
+</section>
 
+</main>
 </body>
 </html>
