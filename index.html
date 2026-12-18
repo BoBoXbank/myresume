@@ -23,19 +23,18 @@
     background: #fff;
     box-shadow: 0 1px 4px rgba(0,0,0,.15);
   }
-  header { text-align: center; margin-bottom: 8px; }
-  h1 { font-size: 20pt; margin: 0; letter-spacing: .5px; }
+  header { text-align: left; margin-bottom: 8px; }
+  h1 { font-size: 19pt; line-height: 1.05; margin: 0; color: #0E5A3C; }
   .contact { margin-top: 3px; font-size: 10pt; }
   .contact span + span::before { content: " | "; color: #555; }
   a { color: #111; text-decoration: none; }
   a:hover { text-decoration: underline; }
   h2 {
-    font-size: 11pt;
-    text-transform: uppercase;
-    letter-spacing: .8px;
+    font-size: 11.5pt;
+    color: #0E5A3C;
     margin: 11px 0 4px;
     padding-bottom: 2px;
-    border-bottom: 1px solid #111;
+    border-bottom: 1px solid #B9C7C0;
   }
   p { margin: 0 0 3px; }
   .row { display: flex; justify-content: space-between; gap: 12px; }
@@ -51,7 +50,7 @@
     html { background: #fff; }
     .page { margin: 0; padding: 0; box-shadow: none; max-width: none; }
     body { font-size: 10pt; line-height: 1.24; }
-    h2 { margin: 8px 0 3px; }
+    h2 { margin: 6px 0 2px; }
     .entry { margin-bottom: 4px; }
   }
   @media (max-width: 640px) {
@@ -65,7 +64,7 @@
 <main class="page">
 
 <header>
-  <h1>PAPHAKORN CHANDEE</h1>
+  <h1>Paphakorn Chandee</h1>
   <div class="contact">
     <span>Si Racha, Chon Buri, Thailand</span>
     <span><a href="mailto:papakon805@gmail.com">papakon805@gmail.com</a></span>
@@ -76,7 +75,7 @@
 
 <section>
   <h2>Summary</h2>
-  <p>Third-year Computer Engineering student (GPAX 3.73) seeking a co-op position from November 2027 to March 2028 in embedded systems, industrial IoT or digital hardware. Builds firmware for ESP32 microcontrollers, RTL designs for FPGAs and Linux system software, and publishes each project on GitHub with its test results.</p>
+  <p>Third-year Computer Engineering student (GPAX 3.73) seeking a co-op position from November 2027 to March 2028 in embedded systems, industrial IoT or digital hardware. Writes firmware for ESP32 boards, digital designs for FPGAs and system software for Linux. Main projects are on GitHub with their test results.</p>
 </section>
 
 <section>
@@ -100,7 +99,7 @@
   <p><span class="label">Languages:</span> C, C++, Python, Verilog, Java, SQL, HTML</p>
   <p><span class="label">Embedded and hardware:</span> ESP32 (Arduino framework, PlatformIO), FreeRTOS, UART, SPI, I2C, ADC/DAC/PWM, Altera DE1 FPGA, Quartus II, ModelSim, RISC-V GCC toolchain</p>
   <p><span class="label">Networking and systems:</span> TCP/IP, MQTT over TLS, Wi-Fi, Bluetooth, Linux, shell scripting, Git</p>
-  <p><span class="label">Web and data:</span> Flask, MySQL, REST APIs, JSON</p>
+  <p><span class="label">Web and data:</span> Flask, MySQL, TiDB Cloud, REST APIs, JSON, deployment on Render</p>
 </section>
 
 <section>
@@ -108,7 +107,7 @@
 
   <div class="entry">
     <div class="row">
-      <span><span class="title">RV32I Single-Cycle SoC on FPGA</span> · Individual · <a href="https://github.com/BoBoXbank/rv32i-soc-fpga">GitHub</a></span>
+      <span><span class="title">RV32I Single-Cycle SoC on FPGA</span>, individual project, <a href="https://github.com/BoBoXbank/rv32i-soc-fpga">GitHub</a></span>
       <span class="right">Aug – Oct 2026</span>
     </div>
     <ul>
@@ -119,7 +118,7 @@
 
   <div class="entry">
     <div class="row">
-      <span><span class="title">Wireless Polygraph Wristband</span> · Pair project · <a href="https://github.com/Baconkinh/Wireless-Polygraph-2026">GitHub</a></span>
+      <span><span class="title">Wireless Polygraph Wristband</span>, pair project, <a href="https://github.com/Baconkinh/Wireless-Polygraph-2026">GitHub</a></span>
       <span class="right">Jun – Oct 2026</span>
     </div>
     <ul>
@@ -130,33 +129,41 @@
 
   <div class="entry">
     <div class="row">
-      <span><span class="title">ESP32 Embedded Firmware Labs</span> · Pair work · <a href="https://github.com/BoBoXbank/esp32-embedded-labs">GitHub</a></span>
+      <span><span class="title">ESP32 Embedded Firmware Labs</span>, pair work, <a href="https://github.com/BoBoXbank/esp32-embedded-labs">GitHub</a></span>
       <span class="right">Jun – Oct 2026</span>
     </div>
     <ul>
-      <li>Wrote firmware for 20 projects covering interrupts, UART, SPI and I2C peripherals, ADC/DAC, NVS settings, SPIFFS logging and an on-board JSON web API.</li>
-      <li>Connected the board to HiveMQ Cloud over MQTT/TLS with last-will status; all 20 projects build in PlatformIO with credentials kept out of the source code.</li>
+      <li>Wrote firmware for 20 PlatformIO projects covering interrupts, UART, SPI, I2C, ADC/DAC, NVS, SPIFFS logging, an on-board JSON web API and MQTT/TLS to HiveMQ Cloud, with credentials kept out of the source code.</li>
     </ul>
   </div>
 
   <div class="entry">
     <div class="row">
-      <span><span class="title">AES-128 Encryption Core</span> · Individual · <a href="https://github.com/BoBoXbank/aes128-verilog">GitHub</a></span>
+      <span><span class="title">AES-128 Encryption Core</span>, individual project, <a href="https://github.com/BoBoXbank/aes128-verilog">GitHub</a></span>
       <span class="right">Sep 2026</span>
     </div>
     <ul>
-      <li>Implemented an iterative AES-128 core in Verilog with AI coding assistants under a written timing contract, at 11 clock cycles per block.</li>
-      <li>Verified it with 846 self-checking test cases, two independent instructor testbenches (11/11 and 15/15) and mutation testing with 10 injected bugs.</li>
+      <li>Implemented an iterative AES-128 core in Verilog (11 cycles per block) with AI coding assistants under a written timing contract; verified with 846 self-checking cases, two instructor testbenches (11/11, 15/15) and 10 injected-bug mutation tests.</li>
     </ul>
   </div>
 
   <div class="entry">
     <div class="row">
-      <span><span class="title">msh – Mini Unix Shell in C</span> · Team project, sole developer · <a href="https://github.com/BoBoXbank/msh-mini-shell">GitHub</a></span>
+      <span><span class="title">msh, a Unix Shell in C</span>, team project, sole developer, <a href="https://github.com/BoBoXbank/msh-mini-shell">GitHub</a></span>
       <span class="right">Sep – Oct 2026</span>
     </div>
     <ul>
       <li>Wrote all of the code for a Linux shell with pipelines, I/O redirection, background jobs and Ctrl-C/Ctrl-Z handling through process groups; passes all 29 cases of a pseudo-terminal test suite, and Valgrind reports no heap leaks in the shell process.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <span><span class="title">KU FixIt, Campus Repair Reporting Web App</span>, team project, <a href="https://github.com/BoBoXbank/KU_FixIt">GitHub</a>, <a href="https://ku-fixit.onrender.com/">live demo</a></span>
+      <span class="right">Feb – Mar 2026</span>
+    </div>
+    <ul>
+      <li>Flask web app with separate pages for students, department technicians and admins, deployed on Render with a TiDB Cloud (MySQL) database over TLS; sign-up needs an email one-time code and a @ku.th address, and ten wrong passwords lock the account.</li>
     </ul>
   </div>
 </section>
@@ -164,11 +171,11 @@
 <section>
   <h2>Certifications and Awards</h2>
   <ul>
-    <li><span class="label">Information Technology Specialist – Software Development</span>, Certiport (Pearson VUE), Aug 2026 – score 1000/1000</li>
+    <li><span class="label">Information Technology Specialist, Software Development</span>, Certiport (Pearson VUE), Aug 2026, score 1000/1000</li>
     <li><span class="label">TOEIC Listening and Reading: 640</span> (CEFR B1), Jul 2026</li>
-    <li><span class="label">Good Academic Performance Award</span>, Kasetsart University – Academic Years 2024 and 2025</li>
-    <li><span class="label">Academic Merit Scholarship</span>, SSUP Group – Academic Years 2024 and 2025</li>
-    <li><span class="label">ICPC Thailand National Contest 2026</span> – Eastern region representative, team of three</li>
+    <li><span class="label">Good Academic Performance Award</span>, Kasetsart University, Academic Years 2024 and 2025</li>
+    <li><span class="label">Academic Merit Scholarship</span>, SSUP Group, Academic Years 2024 and 2025</li>
+    <li><span class="label">ICPC Thailand National Contest 2026</span>, Eastern region representative, team of three</li>
   </ul>
 </section>
 
